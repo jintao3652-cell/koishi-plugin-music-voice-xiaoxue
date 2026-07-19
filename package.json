@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-music-voice-xiaoxue",
-  "description": "fork from小学的网易云插件，但是加入了KOU KOU MUSIC和 Q / Q music(如侵权，请联系删除)",
-  "version": "1.1.1",
+  "description": "fork from小学的网易云插件，但是加入了KOU KOU MUSIC�?Q / Q music(如侵权，请联系删�?",
+  "version": "1.1.2",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
